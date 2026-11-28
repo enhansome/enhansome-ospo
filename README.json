@@ -205,8 +205,8 @@
             "id": 648340231,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T17:14:16Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-28T04:00:07Z",
+            "open_issues": 9,
             "owner": "github-community-projects",
             "repo": "issue-metrics",
             "stars": 541,
@@ -470,7 +470,7 @@
             "open_issues": 30,
             "owner": "microsoft",
             "repo": "opensource-management-portal",
-            "stars": 537,
+            "stars": 536,
             "topics": [
               "github",
               "github-app",
@@ -526,7 +526,7 @@
             "open_issues": 51,
             "owner": "finos",
             "repo": "git-proxy",
-            "stars": 272,
+            "stars": 273,
             "topics": [
               "gitops",
               "scans",
@@ -551,7 +551,7 @@
             "open_issues": 2,
             "owner": "github-community-projects",
             "repo": "stale-repos",
-            "stars": 205,
+            "stars": 206,
             "topics": [
               "actions",
               "archive",
@@ -692,7 +692,7 @@
             "open_issues": 7,
             "owner": "indeedeng",
             "repo": "Mariner-Issue-Collector",
-            "stars": 25,
+            "stars": 24,
             "topics": [
               "hacktoberfest"
             ]
@@ -717,11 +717,11 @@
             "id": 1725199,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-26T11:52:59Z",
-            "open_issues": 235,
+            "last_commit": "2026-11-28T08:57:34Z",
+            "open_issues": 234,
             "owner": "github-linguist",
             "repo": "linguist",
-            "stars": 13807,
+            "stars": 13809,
             "topics": [
               "language-grammars",
               "language-statistics",
@@ -845,11 +845,11 @@
             "id": 11457947,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T10:48:51Z",
-            "open_issues": 915,
+            "last_commit": "2026-11-28T18:01:08Z",
+            "open_issues": 910,
             "owner": "DependencyTrack",
             "repo": "dependency-track",
-            "stars": 4538,
+            "stars": 4544,
             "topics": [
               "appsec",
               "bill-of-materials",
@@ -887,10 +887,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-25T14:28:57Z",
-            "open_issues": 1880,
+            "open_issues": 1879,
             "owner": "aboutcode-org",
             "repo": "scancode-toolkit",
-            "stars": 2683,
+            "stars": 2684,
             "topics": [
               "copyright",
               "copyright-scan",
@@ -932,7 +932,7 @@
             "open_issues": 37,
             "owner": "mono0926",
             "repo": "LicensePlist",
-            "stars": 2538,
+            "stars": 2539,
             "topics": [
               "automation",
               "cli",
@@ -961,8 +961,8 @@
             "id": 107540288,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T19:23:30Z",
-            "open_issues": 326,
+            "last_commit": "2026-11-28T19:41:53Z",
+            "open_issues": 324,
             "owner": "oss-review-toolkit",
             "repo": "ort",
             "stars": 2130,
@@ -1028,7 +1028,7 @@
             "open_issues": 21,
             "owner": "fossas",
             "repo": "fossa-cli",
-            "stars": 1534,
+            "stars": 1533,
             "topics": [
               "open-source-licensing",
               "open-source-vulnerabilities"
@@ -1179,11 +1179,11 @@
             "id": 1157720466,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:24:39Z",
+            "last_commit": "2026-11-28T13:43:38Z",
             "open_issues": 11,
             "owner": "sktelecom",
             "repo": "bomlens",
-            "stars": 32,
+            "stars": 33,
             "topics": [
               "cdxgen",
               "cyclonedx",
@@ -1222,11 +1222,11 @@
             "id": 31028375,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-27T21:00:29Z",
-            "open_issues": 308,
+            "last_commit": "2026-11-28T18:40:40Z",
+            "open_issues": 303,
             "owner": "DefectDojo",
             "repo": "django-DefectDojo",
-            "stars": 5291,
+            "stars": 5293,
             "topics": [
               "analytics",
               "appsec",
@@ -1263,7 +1263,7 @@
             "open_issues": 21,
             "owner": "eclipse-steady",
             "repo": "steady",
-            "stars": 548,
+            "stars": 547,
             "topics": [
               "open-source",
               "security-tools"
@@ -1276,7 +1276,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:09:22.085Z",
+    "last_updated": "2026-11-28T19:56:16.490Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome tools for managing open source programs",

@@ -39,7 +39,7 @@ CLA and DCO management tools.
 
 Tools for tracking and visualizing GitHub activity.
 
-* [Issue/PR/Discussion Metrics](https://github.com/github/issue-metrics) ⭐ 541 | 🐛 11 | 🌐 Python | 📅 2026-11-26 - A GitHub Action that searches for pull requests/issues/discussions in a repository or organization and measures several available metrics like time to close and time to first response. It calculates the metrics and writes the metrics to a Markdown file. The issues/pull requests/discussions can be filtered by using a search query.
+* [Issue/PR/Discussion Metrics](https://github.com/github/issue-metrics) ⭐ 541 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - A GitHub Action that searches for pull requests/issues/discussions in a repository or organization and measures several available metrics like time to close and time to first response. It calculates the metrics and writes the metrics to a Markdown file. The issues/pull requests/discussions can be filtered by using a search query.
 * [Repohistory](https://github.com/repohistory/repohistory) ⭐ 440 | 🐛 13 | 🌐 TypeScript | 📅 2026-03-04 - An analytics tool for tracking GitHub repo traffic history longer than 14 days.
 * [osstracker](https://github.com/Netflix/osstracker) ⭐ 379 | 🐛 18 | 🌐 Scala | 📅 2024-03-10 - An application that collects information about a GitHub organization and aggregates the data across all projects within that organization into a single user interface to be used by various roles within the owning organization.
 * [MeasureOSS](https://github.com/MeasureOSS/Measure) ⭐ 161 | 🐛 46 | 🌐 JavaScript | 📅 2023-04-18 - A contributor relationship management system.
@@ -55,10 +55,10 @@ Tools for managing GitHub organizations and repositories.
 
 * [Copybara](https://github.com/google/copybara) ⭐ 3,953 | 🐛 112 | 🌐 Java | 📅 2026-11-24 - A tool for transforming and moving code between repositories.
 * [hubcommander](https://github.com/Netflix/hubcommander) ⭐ 1,315 | 🐛 16 | 🌐 Python | 📅 2026-04-13 - A Slack bot for GitHub organization management.
-* [opensource-management-portal](https://github.com/microsoft/opensource-management-portal) ⭐ 537 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27 - Microsoft's Open Source Portal for GitHub is a tool to help large organizations with GitHub management operations, onboarding and more. It is implemented in Node.js.
+* [opensource-management-portal](https://github.com/microsoft/opensource-management-portal) ⭐ 536 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27 - Microsoft's Open Source Portal for GitHub is a tool to help large organizations with GitHub management operations, onboarding and more. It is implemented in Node.js.
 * [Pepper](https://github.com/genuinetools/pepper) ⭐ 357 | 🐛 2 | 🌐 Go | 📅 2023-01-12 - A tool for performing actions on GitHub repos or a single repo.
-* [(Corporate) Git Proxy](https://github.com/finos/git-proxy) ⭐ 272 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-27 - Scan outgoing attempts to push to public repository and raise compliance/info-sec friendly checks before allowing the push to complete.
-* [Stale Repos Action](https://github.com/github/stale-repos) ⭐ 205 | 🐛 2 | 🌐 Python | 📅 2026-11-26 - Get a regular report of inactive repositories in your organization so that you can choose to archive or revive.
+* [(Corporate) Git Proxy](https://github.com/finos/git-proxy) ⭐ 273 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-27 - Scan outgoing attempts to push to public repository and raise compliance/info-sec friendly checks before allowing the push to complete.
+* [Stale Repos Action](https://github.com/github/stale-repos) ⭐ 206 | 🐛 2 | 🌐 Python | 📅 2026-11-26 - Get a regular report of inactive repositories in your organization so that you can choose to archive or revive.
 * [Sheriff](https://github.com/electron/sheriff) ⭐ 154 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-17 - Controls and monitors organization permissions across GitHub, Slack and GSuite.
 * [Automated GitHub Organization Invites](https://github.com/thundergolfer/automated-github-organization-invites) ⭐ 109 | 🐛 9 | 🌐 Ruby | 📅 2023-03-16 - Host a webpage to allow people to click and receive an invite to your GitHub Organization.
 * [Grit](https://github.com/grailbio/grit) ⭐ 64 | 🐛 2 | 🌐 Go | 📅 2023-04-16 - A tool to mirror monorepo subtrees to GitHub.
@@ -80,7 +80,7 @@ Tools for project governance and community management.
 
 Tools for assessing and improving project quality.
 
-* [Linguist](https://github.com/github-linguist/linguist) ⭐ 13,807 | 🐛 235 | 🌐 Ruby | 📅 2026-11-26 - Identify the programming languages used in a project.
+* [Linguist](https://github.com/github-linguist/linguist) ⭐ 13,809 | 🐛 234 | 🌐 Ruby | 📅 2026-11-28 - Identify the programming languages used in a project.
 * [RepoLinter](https://github.com/todogroup/repolinter) ⚠️ Archived - Lint open source repositories for common issues.
 * [Repo Health Check](https://github.com/dogweather/repo-health-check) ⭐ 86 | 🐛 16 | 🌐 CoffeeScript | 📅 2024-06-07 - Analyze a project: How are the maintainers doing?
 * [Fosstars](https://github.com/SAP/fosstars-rating-core) ⚠️ Archived - A framework for defining and calculating ratings for open source projects.
@@ -97,18 +97,18 @@ Tools/frameworks for managing software supply chain security.
 
 Tools for managing and tracking open source licenses.
 
-* [DependencyTrack](https://github.com/DependencyTrack/dependency-track) ⭐ 4,538 | 🐛 915 | 🌐 Java | 📅 2026-11-27 - An intelligent component analysis platform that allows organizations to identify and reduce risk in the software supply chain.
-* [ScanCode toolkit](https://github.com/aboutcode-org/scancode-toolkit) ⭐ 2,683 | 🐛 1,880 | 🌐 Python | 📅 2026-11-25 - Scan code for licenses, copyright and dependencies.
-* [LicensePlist](https://github.com/mono0926/LicensePlist) ⭐ 2,538 | 🐛 37 | 🌐 Swift | 📅 2026-09-30 - A command-line tool that automatically generates a Plist of all your dependencies, including files added manually (specified by YAML config file) or using Carthage or CocoaPods.
-* [OSS Review Toolkit](https://github.com/oss-review-toolkit/ort) ⭐ 2,130 | 🐛 326 | 🌐 Kotlin | 📅 2026-11-27 - Enables highly automated and customizable open source compliance checks od the source code and dependencies of a project by scanning it, downloading its sources, reporting any errors and violations against user-defined rules, and by creating third-party attribution documentation.
+* [DependencyTrack](https://github.com/DependencyTrack/dependency-track) ⭐ 4,544 | 🐛 910 | 🌐 Java | 📅 2026-11-28 - An intelligent component analysis platform that allows organizations to identify and reduce risk in the software supply chain.
+* [ScanCode toolkit](https://github.com/aboutcode-org/scancode-toolkit) ⭐ 2,684 | 🐛 1,879 | 🌐 Python | 📅 2026-11-25 - Scan code for licenses, copyright and dependencies.
+* [LicensePlist](https://github.com/mono0926/LicensePlist) ⭐ 2,539 | 🐛 37 | 🌐 Swift | 📅 2026-09-30 - A command-line tool that automatically generates a Plist of all your dependencies, including files added manually (specified by YAML config file) or using Carthage or CocoaPods.
+* [OSS Review Toolkit](https://github.com/oss-review-toolkit/ort) ⭐ 2,130 | 🐛 324 | 🌐 Kotlin | 📅 2026-11-28 - Enables highly automated and customizable open source compliance checks od the source code and dependencies of a project by scanning it, downloading its sources, reporting any errors and violations against user-defined rules, and by creating third-party attribution documentation.
 * [LicenseFinder](https://github.com/pivotal/LicenseFinder) ⭐ 1,803 | 🐛 150 | 🌐 Ruby | 📅 2024-07-22 - Find licenses for your project's dependencies.
-* [fossa-cli](https://github.com/fossas/fossa-cli) ⭐ 1,534 | 🐛 21 | 🌐 Haskell | 📅 2026-11-27 - Fast, portable and reliable dependency analysis for any codebase.
+* [fossa-cli](https://github.com/fossas/fossa-cli) ⭐ 1,533 | 🐛 21 | 🌐 Haskell | 📅 2026-11-27 - Fast, portable and reliable dependency analysis for any codebase.
 * [Licensed](https://github.com/licensee/licensed) ⭐ 1,048 | 🐛 0 | 🌐 Ruby | 📅 2026-11-20 - A Ruby gem to cache and verify the licenses of dependencies.
 * [Licensee](https://github.com/licensee/licensee) ⭐ 921 | 🐛 6 | 🌐 Ruby | 📅 2026-11-23 - Identify a project's license file.
 * [License Classifier](https://github.com/google/licenseclassifier) ⚠️ Archived - A library and set of tools that can analyze text to determine what type of license it contains.
 * [askalono](https://github.com/jpeddicord/askalono) ⚠️ Archived - A library and command-line tool to help detect license texts. It's designed to be fast, accurate, and to support a wide variety of license texts.
 * [dpkg-licenses](https://github.com/daald/dpkg-licenses) ⭐ 178 | 🐛 5 | 🌐 Shell | 📅 2023-10-13 - A command line tool which lists the licenses of all installed packages in a Debian-based system (like Ubuntu).
-* [BomLens](https://github.com/sktelecom/bomlens) ⭐ 32 | 🐛 11 | 🌐 Shell | 📅 2026-11-27 - Generate CycloneDX SBOMs, open source notice files, and license/security risk reports from source, containers, firmware, and AI models. Runs locally in Docker with a CLI, web UI, and desktop app.
+* [BomLens](https://github.com/sktelecom/bomlens) ⭐ 33 | 🐛 11 | 🌐 Shell | 📅 2026-11-28 - Generate CycloneDX SBOMs, open source notice files, and license/security risk reports from source, containers, firmware, and AI models. Runs locally in Docker with a CLI, web UI, and desktop app.
 * [SPDX](https://spdx.dev/) - Set of standards for communicating the components, licenses and copyright associated with a software package.
 * [FOSSology](https://www.fossology.org) - Scan code for license, copyright and export control information.
 * [FOSSID](https://fossid.com) - A comprehensive commercial scanner for licenses and vulnerabilities.  Knowledgebase covers 78M+ repositories and 600B+ snippets. Includes detailed snippet scanning to detect the license on fragments and copied/pasted code, even if the open source license is not explicitly or correctly declared.
@@ -138,8 +138,8 @@ Tools for creating and managing project websites and documentation.
 
 Security scanning and vulnerability management tools.
 
-* [DefectDojo](https://github.com/defectdojo/django-defectdojo) ⭐ 5,291 | 🐛 308 | 🌐 Python | 📅 2026-11-27 - An OWASP flagship DevSecOps platform that streamlines the vulnerability management lifecycle by importing findings from 200+ security scanning tools, deduplicating them, and tracking remediation across products and engagements.
-* [Eclipse Steady](https://github.com/eclipse-steady/steady) ⭐ 548 | 🐛 21 | 🌐 Java | 📅 2023-12-04 - Helps to discover, assess and mitigate known vulnerabilities in Java and Python projects. Formerly known as "Vulnerability Assessement Tool" (Vulas).
+* [DefectDojo](https://github.com/defectdojo/django-defectdojo) ⭐ 5,293 | 🐛 303 | 🌐 Python | 📅 2026-11-28 - An OWASP flagship DevSecOps platform that streamlines the vulnerability management lifecycle by importing findings from 200+ security scanning tools, deduplicating them, and tracking remediation across products and engagements.
+* [Eclipse Steady](https://github.com/eclipse-steady/steady) ⭐ 547 | 🐛 21 | 🌐 Java | 📅 2023-12-04 - Helps to discover, assess and mitigate known vulnerabilities in Java and Python projects. Formerly known as "Vulnerability Assessement Tool" (Vulas).
 
 ## In-Kind Donations
 
@@ -156,4 +156,4 @@ The following organizations have formal or informal programs for offering in-kin
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
