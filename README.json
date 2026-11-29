@@ -522,8 +522,8 @@
             "id": 256513079,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:56:41Z",
-            "open_issues": 51,
+            "last_commit": "2026-11-29T09:36:17Z",
+            "open_issues": 57,
             "owner": "finos",
             "repo": "git-proxy",
             "stars": 273,
@@ -721,7 +721,7 @@
             "open_issues": 234,
             "owner": "github-linguist",
             "repo": "linguist",
-            "stars": 13809,
+            "stars": 13811,
             "topics": [
               "language-grammars",
               "language-statistics",
@@ -845,11 +845,11 @@
             "id": 11457947,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T18:01:08Z",
+            "last_commit": "2026-11-29T16:35:45Z",
             "open_issues": 910,
             "owner": "DependencyTrack",
             "repo": "dependency-track",
-            "stars": 4544,
+            "stars": 4545,
             "topics": [
               "appsec",
               "bill-of-materials",
@@ -887,7 +887,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-25T14:28:57Z",
-            "open_issues": 1879,
+            "open_issues": 1883,
             "owner": "aboutcode-org",
             "repo": "scancode-toolkit",
             "stars": 2684,
@@ -932,7 +932,7 @@
             "open_issues": 37,
             "owner": "mono0926",
             "repo": "LicensePlist",
-            "stars": 2539,
+            "stars": 2540,
             "topics": [
               "automation",
               "cli",
@@ -961,7 +961,7 @@
             "id": 107540288,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T19:41:53Z",
+            "last_commit": "2026-11-29T20:13:59Z",
             "open_issues": 324,
             "owner": "oss-review-toolkit",
             "repo": "ort",
@@ -1028,7 +1028,7 @@
             "open_issues": 21,
             "owner": "fossas",
             "repo": "fossa-cli",
-            "stars": 1533,
+            "stars": 1534,
             "topics": [
               "open-source-licensing",
               "open-source-vulnerabilities"
@@ -1222,11 +1222,11 @@
             "id": 31028375,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T18:40:40Z",
+            "last_commit": "2026-11-29T05:10:36Z",
             "open_issues": 303,
             "owner": "DefectDojo",
             "repo": "django-DefectDojo",
-            "stars": 5293,
+            "stars": 5296,
             "topics": [
               "analytics",
               "appsec",
@@ -1276,7 +1276,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:56:16.490Z",
+    "last_updated": "2026-11-29T20:26:01.747Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome tools for managing open source programs",
